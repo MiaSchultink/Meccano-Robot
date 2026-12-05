@@ -2,7 +2,7 @@ I'm trying to revive my old Meccano robot. We bought it over 10 years ago and ha
 
 **Meccano robot**
 
-<img width="1603" height="2417" alt="image" src="https://github.com/user-attachments/assets/6ae01452-2455-421d-b85f-d60ff722cdde" />
+<img width="888" height="1530" alt="image" src="https://github.com/user-attachments/assets/b9b2dee4-6bcf-4e4d-b5bf-b62553ed6c91" />
 
 
 I'm bringing it back to life and getting it independently moving around the house and detecting objects and humnans in its path.
