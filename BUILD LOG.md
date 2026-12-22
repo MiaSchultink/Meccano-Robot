@@ -1,5 +1,9 @@
+# Motivation
+Given the resources I had at home, this seemed like a much cooler project than building a small RC car or another small 3D printed device. So, I went for it.
+
 Started by trying to revive the existing Meccano robot. It was covered in dust and looked like any robot that hadn't been touched in 10 years would look.
 
+# Build process
 I figured the battery was dead and looked up the manual to figure out how to charge it. I quickly learned that it has a custom battery pack and charger which I didn't have anymore. Bonus, the product and its charger are non longer manufactured. I started looking for replacement chargers sold locally online. I was also considering buying a whole new battery pack as I wasn't sure the original one still works.
 
 Since that was a bust, I started looking at how I could move the servos on it with an Arduino. I decideed I would try to move a single servo first as that wouldn't require that much power. I noticed some people made open source libraries for controlling these types of motors from an Arduino. The one I decided to start with is documented here. https://github.com/alexfrederiksen/MeccanoidForArduino/tree/master
@@ -106,6 +110,7 @@ I ordered from about 4 different local suppliers. Some of the components arrived
 While I waited for the rest to arrive, I tested some more of the motors to make sure they still worked. I couldn't test the feet as I didn't have proper equipment to communicate with the DC motors yet.
 
 https://github.com/user-attachments/assets/68c55994-7971-4090-b4d5-8631b27985c9
+
 
 
 
