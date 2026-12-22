@@ -110,14 +110,40 @@ While I waited for the rest to arrive, I tested some more of the motors to make 
 
 https://github.com/user-attachments/assets/68c55994-7971-4090-b4d5-8631b27985c9
 
+I planned to use a Raspberry Pi for object detection and vision processing later on. My brother claimed to have one he bought in Japan a while ago. After some extensive digging I found it only to discover it was only a Pi 3 (not much help). I'd have to get a new one anyway.
+
+<img width="768" height="1024" alt="4D7422BF-FE21-4D80-8754-ADD5B3A6FEFC_1_105_c" src="https://github.com/user-attachments/assets/96f52e56-b030-4300-a04b-f47fbaa9050b" />
 
 
+Most of the rest of the components finally arrived.
+
+I made sure my ESP32 and logic level shifter work with some basic code.
+
+https://github.com/user-attachments/assets/266195cb-87b2-4e48-8e0b-7e32d51f9597
+
+I started playing with the converter.
+
+<img width="768" height="1024" alt="D9595F58-0D31-48FF-AF65-EFAEBF4843C4_1_105_c" src="https://github.com/user-attachments/assets/bcaf5463-62e8-4fd2-bc86-3b201db2307e" />
 
 
+I looked to Tinkercad to plan the circuit, but I quickly found it didn't have many of the components I had. I tried a few other softwares and hit the same wall. Finally, I tried making a simple diagram to represent the circuit with Claude. It's intial suggestions were not to my liking. I adjusted the desgin accordingly. There were about 15 versions before I was happy with it.
 
 
+This was one of the first versions
+
+<img width="689" height="714" alt="Screenshot 2026-12-22 at 22 09 46" src="https://github.com/user-attachments/assets/3bf3b004-4b5e-4778-8a2d-85b8624255ef" />
 
 
+This was one of the last
+
+<img width="559" height="720" alt="Screenshot 2026-12-22 at 22 10 45" src="https://github.com/user-attachments/assets/a16c48ab-c8ef-4fc4-a13c-5576880ea05c" />
+
+I'm actually really happy I used this resource because it suggesgted a few safety things I wouldn't have thought of as a person with limited electrical experience. I added a fuse and some thicker wires to my shopping list. I used more resistors.
 
 
+Building the circuit was harder than I thought, particularely because I didn't have access to proper soldering equipment.
+
+<img width="768" height="1024" alt="E572D210-1F0F-48F4-B1CC-C79FD9AC9B5D_1_105_c" src="https://github.com/user-attachments/assets/238b2836-46e4-45af-bdeb-03c62dab0203" />
+
+<img width="768" height="1024" alt="966C123C-1568-4B6A-80FB-D04BBE4374FF_1_105_c" src="https://github.com/user-attachments/assets/877722a6-6732-4e2e-ae38-d62c64121e0c" />
 
